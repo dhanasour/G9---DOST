@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b4a9a">
+    <meta name="description" content="Explore DOST scholarships, research grants, weather advisories, innovation programs, attached agencies, and public services.">
+    <title>Department of Science and Technology | Republic of the Philippines</title>
+    <link rel="icon" href="public/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="public/icon-light-32x32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="public/apple-icon.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="top">
+      <a class="skip-link" href="#main">Skip to main content</a>
+      <div class="topbar" id="topbar" data-home="true" data-past-hero="false">
+        <div class="govbar">
+          <div class="container govbar-inner">
+            <div class="gov-identity">
+              <a href="https://www.gov.ph" target="_blank" rel="noreferrer">GOVPH</a>
+              <span>Republic of the Philippines</span>
+            </div>
+            <p class="clock"><span>Philippine Standard Time: </span><time id="philippine-time"></time></p>
+          </div>
+        </div>
+        <header class="site-header">
+          <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Department of Science and Technology home">
+              <img src="public/images/dost-logo.png" alt="">
+              <span class="brand-copy">
+                <span>Republic of the Philippines</span>
+                <span>Department of Science and Technology</span>
+              </span>
+            </a>
+            <nav class="main-nav" aria-label="Main">
+              <ul>
+<!--@nav:main-->
+              </ul>
+            </nav>
+            <a class="hotline-link" href="#contact">Hotlines</a>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16"></path>
+              </svg>
+            </button>
+          </div>
+          <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+            <ul class="container">
+<!--@nav:mobile-->
+            </ul>
+          </nav>
+        </header>
+      </div>
+
+      <main id="main">
+        <section class="hero page-view" id="hero" data-page-view="home" aria-labelledby="hero-title">
+          <div class="container hero-inner">
+            <div class="hero-copy">
+              <p class="eyebrow-pill">Department of Science and Technology</p>
+              <h1 id="hero-title">Science for the People.</h1>
+              <p>Explore DOST scholarships, research grants, weather advisories, and innovation programs built to empower Filipinos and local communities.</p>
+              <div class="hero-actions">
+                <a class="button button-gold" href="#programs">Explore programs</a>
+                <a class="button button-outline" href="#about">About DOST</a>
+              </div>
+            </div>
+            <div class="finder">
+              <label for="service-search">How can DOST help you today?</label>
+              <div class="search-field">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m20 20-4-4"></path>
+                </svg>
+                <input id="service-search" type="search" placeholder="Search programs and services" autocomplete="off">
+              </div>
+              <ul class="search-results" id="search-results" aria-live="polite"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section page-view" id="programs" data-page-view="programs" aria-labelledby="programs-title" hidden>
+          <div class="container programs-layout">
+            <div class="section-heading">
+              <p class="section-eyebrow">Programs &amp; Services</p>
+              <h2 id="programs-title">Serving students, businesses, researchers, and communities</h2>
+              <p>DOST programs turn science into practical help for Filipinos — whether you are applying for a scholarship or upgrading a family business.</p>
+            </div>
+            <ul class="program-grid">
+<!--@programs-->
+            </ul>
+          </div>
+        </section>
+
+        <section class="content-section section-muted page-view" id="about" data-page-view="about" aria-labelledby="about-title" hidden>
+          <div class="container about-grid">
+            <div class="about-copy">
+              <div class="section-heading">
+                <p class="section-eyebrow">About DOST</p>
+                <h2 id="about-title">The premier science agency of the Philippines</h2>
+                <p>The Department of Science and Technology is the executive department responsible for coordinating science and technology projects and formulating policies for the country's S&amp;T development.</p>
+              </div>
+              <dl class="pillars">
+                <div class="pillar">
+                  <dt>Mandate</dt>
+                  <dd>To provide central direction, leadership, and coordination of all scientific and technological activities, and to formulate policies and programs that support national development.</dd>
+                </div>
+                <div class="pillar">
+                  <dt>Vision</dt>
+                  <dd>A science, technology, and innovation community that improves the quality of life of every Filipino and makes the country globally competitive.</dd>
+                </div>
+                <div class="pillar">
+                  <dt>Mission</dt>
+                  <dd>To deliver relevant research, human resource development, and technology services that empower Filipinos and drive inclusive, sustainable growth.</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="history">
+              <h3>Our history</h3>
+              <ol class="timeline">
+                <li>
+                  <p class="timeline-year">1958</p>
+                  <p class="timeline-title">National Science Development Board</p>
+                  <p class="timeline-text">The Science Act of 1958 (RA 2067) creates the NSDB to coordinate science and technology in the country.</p>
+                </li>
+                <li>
+                  <p class="timeline-year">1981</p>
+                  <p class="timeline-title">National Science and Technology Authority</p>
+                  <p class="timeline-text">The NSDB is reorganized into the NSTA, with a broader policy and implementation role.</p>
+                </li>
+                <li>
+                  <p class="timeline-year">1987</p>
+                  <p class="timeline-title">Department of Science and Technology</p>
+                  <p class="timeline-text">Executive Order No. 128 elevates the agency to a full department with Cabinet-level representation.</p>
+                </li>
+                <li>
+                  <p class="timeline-year">Today</p>
+                  <p class="timeline-text">DOST oversees councils, research institutes, and service institutes, with regional offices serving every part of the country.</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section page-view" id="agencies" data-page-view="agencies" aria-labelledby="agencies-title" hidden>
+          <div class="container agencies-layout">
+            <div class="section-heading">
+              <p class="section-eyebrow">The DOST Family</p>
+              <h2 id="agencies-title">Attached agencies and councils</h2>
+              <p>Specialized institutions under the Department carry out research, deliver public services, and advise the government on science.</p>
+            </div>
+            <div class="agency-tabs" role="tablist" aria-label="Agency groups">
+              <button class="agency-tab" id="tab-service" type="button" role="tab" aria-selected="true" aria-controls="panel-service">S&amp;T Service Institutes <span>{{count.service}}</span></button>
+              <button class="agency-tab" id="tab-rnd" type="button" role="tab" aria-selected="false" aria-controls="panel-rnd" tabindex="-1">Research &amp; Development Institutes <span>{{count.rnd}}</span></button>
+              <button class="agency-tab" id="tab-councils" type="button" role="tab" aria-selected="false" aria-controls="panel-councils" tabindex="-1">Sectoral Planning Councils <span>{{count.councils}}</span></button>
+              <button class="agency-tab" id="tab-advisory" type="button" role="tab" aria-selected="false" aria-controls="panel-advisory" tabindex="-1">Collegial &amp; Advisory Bodies <span>{{count.advisory}}</span></button>
+            </div>
+            <div class="agency-panels">
+              <div class="agency-panel" id="panel-service" role="tabpanel" aria-labelledby="tab-service">
+                <ul class="agency-grid">
+<!--@agencies:service-->
+                </ul>
+              </div>
+              <div class="agency-panel" id="panel-rnd" role="tabpanel" aria-labelledby="tab-rnd" hidden>
+                <ul class="agency-grid">
+<!--@agencies:rnd-->
+                </ul>
+              </div>
+              <div class="agency-panel" id="panel-councils" role="tabpanel" aria-labelledby="tab-councils" hidden>
+                <ul class="agency-grid">
+<!--@agencies:councils-->
+                </ul>
+              </div>
+              <div class="agency-panel" id="panel-advisory" role="tabpanel" aria-labelledby="tab-advisory" hidden>
+                <ul class="agency-grid">
+<!--@agencies:advisory-->
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section section-muted page-view" id="news" data-page-view="news" aria-labelledby="news-title" hidden>
+          <div class="container programs-layout">
+            <div class="section-heading">
+              <p class="section-eyebrow">News &amp; Announcements</p>
+              <h2 id="news-title">Latest from the Department</h2>
+            </div>
+            <div class="news-grid">
+<!--@news-->
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section section-muted page-view" id="dashboard" data-page-view="dashboard" aria-labelledby="dashboard-title" hidden>
+          <div class="container dash-layout">
+            <aside class="dash-sidebar" aria-label="Course navigation">
+              <p class="dash-sidebar-title">Course menu</p>
+              <ul id="dash-nav">
+                <li><button class="dash-nav-btn is-active" type="button" data-dash-target="dashboard-overview">Overview</button></li>
+                <li><button class="dash-nav-btn" type="button" data-dash-target="dashboard-modules">Modules</button></li>
+                <li><button class="dash-nav-btn" type="button" data-dash-target="dashboard-progress">Progress &amp; Mastery</button></li>
+                <li><button class="dash-nav-btn" type="button" data-dash-target="dashboard-grades">Grades &amp; Scores</button></li>
+                <li><button class="dash-nav-btn" type="button" data-dash-target="dashboard-announcements">Announcements</button></li>
+                <li><button class="dash-nav-btn" type="button" data-dash-target="dashboard-activities">Upcoming Activities</button></li>
+                <li><button class="dash-nav-btn" type="button" data-dash-target="dashboard-status">Status</button></li>
+              </ul>
+            </aside>
+            <div class="dash-main">
+              <div class="dash-block" id="dashboard-overview">
+                <div class="section-heading">
+                  <p class="section-eyebrow">Course Dashboard</p>
+                  <h2 id="dashboard-title">{{course.title}}</h2>
+                  <p>{{course.description}}</p>
+                </div>
+                <div class="finder dash-finder">
+                  <label for="dashboard-search">Search this course</label>
+                  <div class="search-field">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <circle cx="11" cy="11" r="7"></circle>
+                      <path d="m20 20-4-4"></path>
+                    </svg>
+                    <input id="dashboard-search" type="search" placeholder="Search modules, announcements, and activities" autocomplete="off">
+                  </div>
+                  <p class="dash-note" id="dashboard-search-note" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="dash-block" id="dashboard-modules">
+                <h3 class="dash-heading">Modules</h3>
+                <ul class="dash-module-grid" id="dash-modules"></ul>
+              </div>
+
+              <div class="dash-block" id="dashboard-progress">
+                <h3 class="dash-heading">Progress &amp; Mastery</h3>
+                <div class="dash-indicators" id="dash-indicators"></div>
+              </div>
+
+              <div class="dash-block" id="dashboard-grades">
+                <h3 class="dash-heading">Grades &amp; Scores</h3>
+                <div class="dash-table-wrap">
+                  <table class="dash-table">
+                    <thead>
+                      <tr><th scope="col">Module</th><th scope="col">Quizzes taken</th><th scope="col">Average</th><th scope="col">Highest</th><th scope="col">Remark</th></tr>
+                    </thead>
+                    <tbody id="dash-grades"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="dash-two">
+                <div class="dash-block" id="dashboard-announcements">
+                  <h3 class="dash-heading">Announcements</h3>
+                  <ul class="dash-list" id="dash-announcements"></ul>
+                </div>
+                <div class="dash-block" id="dashboard-activities">
+                  <h3 class="dash-heading">Upcoming Activities</h3>
+                  <ul class="dash-list" id="dash-activities"></ul>
+                </div>
+              </div>
+
+              <div class="dash-block" id="dashboard-status">
+                <h3 class="dash-heading">Status</h3>
+                <dl class="dash-status" id="dash-status"></dl>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section page-view" id="contact" data-page-view="contact" aria-labelledby="contact-title" hidden>
+          <div class="container contact-grid">
+            <div class="contact-copy">
+              <div class="section-heading">
+                <p class="section-eyebrow">Contact Us</p>
+                <h2 id="contact-title">Public assistance desk</h2>
+                <p>Reach the Department for inquiries about programs, scholarships, and services. Regional and provincial offices can also assist you directly.</p>
+              </div>
+              <ul class="contact-details">
+                <li>
+                  <span class="contact-icon" aria-hidden="true">⌖</span>
+                  <div><p class="contact-label">Main Office</p><p class="contact-value">DOST Compound, General Santos Avenue, Bicutan, Taguig City, Metro Manila</p></div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">☎</span>
+                  <div><p class="contact-label">Trunk Line</p><p class="contact-value">(02) 8837-2071 to 82</p></div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">✉</span>
+                  <div><p class="contact-label">Email</p><p class="contact-value"><a href="mailto:publicassistance@dost.gov.ph">publicassistance@dost.gov.ph</a></p></div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">◷</span>
+                  <div><p class="contact-label">Office Hours</p><p class="contact-value">Monday to Friday, 8:00 AM – 5:00 PM</p></div>
+                </li>
+              </ul>
+              <div class="emergency">
+                <p>In an emergency, call 911.</p>
+                <p>For weather and seismic warnings, follow the official DOST-PAGASA and DOST-PHIVOLCS channels.</p>
+              </div>
+            </div>
+            <div class="faq">
+              <h3>Frequently asked questions</h3>
+              <div class="faq-list">
+<!--@faq-->
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="#top" aria-label="Department of Science and Technology home">
+              <img src="public/images/dost-logo.png" alt="">
+              <span class="brand-copy">
+                <span>Republic of the Philippines</span>
+                <span>Department of Science and Technology</span>
+              </span>
+            </a>
+            <p>All content is in the public domain unless otherwise stated. Science, technology, and innovation for every Filipino.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer">
+            <h2>This site</h2>
+            <ul>
+<!--@nav:footer-->
+            </ul>
+          </nav>
+          <nav class="footer-nav" aria-label="Government links">
+            <h2>Government links</h2>
+            <ul>
+              <li><a href="https://op-proper.gov.ph" target="_blank" rel="noreferrer">Office of the President</a></li>
+              <li><a href="https://legacy.senate.gov.ph" target="_blank" rel="noreferrer">Senate of the Philippines</a></li>
+              <li><a href="https://www.congress.gov.ph" target="_blank" rel="noreferrer">House of Representatives</a></li>
+              <li><a href="https://sc.judiciary.gov.ph" target="_blank" rel="noreferrer">Supreme Court</a></li>
+              <li><a href="https://www.officialgazette.gov.ph" target="_blank" rel="noreferrer">Official Gazette</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <div class="container footer-bottom-inner">
+            <p>Republic of the Philippines · Department of Science and Technology</p>
+            <p>GROUP 9</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="dashboard.js" defer></script>
+    <script>
+      (function () {
+        const timeElement = document.getElementById("philippine-time");
+        const timeFormatter = new Intl.DateTimeFormat("en-PH", {
+          timeZone: "Asia/Manila",
+          weekday: "long",
+          month: "long",
+          day: "numeric",
+          year: "numeric",
+          hour: "numeric",
+          minute: "2-digit",
+          second: "2-digit"
+        });
+
+        function updateTime() {
+          timeElement.textContent = timeFormatter.format(new Date());
+          timeElement.dateTime = new Date().toISOString();
+        }
+
+        updateTime();
+        window.setInterval(updateTime, 1000);
+
+        const menuButton = document.getElementById("menu-toggle");
+        const mobileNav = document.getElementById("mobile-nav");
+        menuButton.addEventListener("click", function () {
+          const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+          menuButton.setAttribute("aria-expanded", String(!isOpen));
+          menuButton.setAttribute("aria-label", isOpen ? "Open menu" : "Close menu");
+          mobileNav.classList.toggle("is-open", !isOpen);
+        });
+
+        mobileNav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Open menu");
+            mobileNav.classList.remove("is-open");
+          });
+        });
+
+        const searchInput = document.getElementById("service-search");
+        const resultsList = document.getElementById("search-results");
+        let searchTimer = 0;
+        let searchToken = 0;
+
+        function showResults(results) {
+          resultsList.replaceChildren();
+          if (results.length === 0) {
+            const item = document.createElement("li");
+            item.className = "search-empty";
+            item.append("No matching service. Contact us through the ");
+            const contactLink = document.createElement("a");
+            contactLink.href = "#contact";
+            contactLink.textContent = "public assistance desk";
+            item.append(contactLink, ".");
+            resultsList.append(item);
+            return;
+          }
+
+          results.forEach(function (result) {
+            const item = document.createElement("li");
+            const link = document.createElement("a");
+            link.href = "#" + result.id;
+            const copy = document.createElement("span");
+            const title = document.createElement("strong");
+            const audience = document.createElement("small");
+            const arrow = document.createElement("span");
+            title.textContent = result.title;
+            audience.textContent = "For " + result.audience.toLowerCase();
+            arrow.textContent = "→";
+            arrow.setAttribute("aria-hidden", "true");
+            copy.append(title, audience);
+            link.append(copy, arrow);
+            item.append(link);
+            resultsList.append(item);
+          });
+        }
+
+        function renderSearchResults() {
+          const query = searchInput.value.trim();
+          window.clearTimeout(searchTimer);
+          if (!query) {
+            searchToken++;
+            resultsList.replaceChildren();
+            return;
+          }
+          searchTimer = window.setTimeout(function () {
+            const token = ++searchToken;
+            fetch("/api/search?q=" + encodeURIComponent(query))
+              .then(function (response) { return response.json(); })
+              .then(function (data) { if (token === searchToken) showResults(data.results); })
+              .catch(function () { /* leave previous results in place if the server is unreachable */ });
+          }, 120);
+        }
+
+        searchInput.addEventListener("input", renderSearchResults);
+
+        const agencyTabs = Array.from(document.querySelectorAll('[role="tab"]'));
+        agencyTabs.forEach(function (tab, index) {
+          tab.addEventListener("click", function () {
+            agencyTabs.forEach(function (otherTab) {
+              const selected = otherTab === tab;
+              otherTab.setAttribute("aria-selected", String(selected));
+              otherTab.tabIndex = selected ? 0 : -1;
+              document.getElementById(otherTab.getAttribute("aria-controls")).hidden = !selected;
+            });
+          });
+
+          tab.addEventListener("keydown", function (event) {
+            if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+            event.preventDefault();
+            const direction = event.key === "ArrowRight" ? 1 : -1;
+            const nextTab = agencyTabs[(index + direction + agencyTabs.length) % agencyTabs.length];
+            nextTab.focus();
+            nextTab.click();
+          });
+        });
+
+        const topbar = document.getElementById("topbar");
+        const hero = document.getElementById("hero");
+        const pageViews = Array.from(document.querySelectorAll("[data-page-view]"));
+        let activePage = "home";
+
+        function getPageFromHash(hash) {
+          if (!hash || hash === "#top") return "home";
+          const target = document.getElementById(hash.slice(1));
+          const view = target && target.closest("[data-page-view]");
+          return view ? view.dataset.pageView : null;
+        }
+
+        function updateTopbar() {
+          topbar.dataset.pastHero = String(activePage !== "home" || hero.getBoundingClientRect().bottom <= 101);
+        }
+
+        function showPage(pageName, hash, updateHistory) {
+          const activeView = pageViews.find((view) => view.dataset.pageView === pageName);
+          if (!activeView) return;
+
+          activePage = pageName;
+          pageViews.forEach((view) => {
+            view.hidden = view !== activeView;
+          });
+          topbar.dataset.home = String(pageName === "home");
+
+          document.querySelectorAll('a[href^="#"]').forEach((link) => {
+            if (getPageFromHash(link.getAttribute("href")) === pageName) {
+              link.setAttribute("aria-current", "page");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+
+          if (updateHistory && hash && window.location.hash !== hash) {
+            window.history.pushState(null, "", hash);
+          }
+
+          window.scrollTo(0, 0);
+          updateTopbar();
+          const target = hash && hash !== "#top" ? document.getElementById(hash.slice(1)) : null;
+          if (target && target.closest("[data-page-view]") === activeView) {
+            target.scrollIntoView({ block: "start" });
+          }
+
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Open menu");
+          mobileNav.classList.remove("is-open");
+        }
+
+        document.addEventListener("click", function (event) {
+          if (!(event.target instanceof Element)) return;
+          const link = event.target.closest('a[href^="#"]');
+          if (!link) return;
+          const hash = link.getAttribute("href");
+          const pageName = getPageFromHash(hash);
+          if (!pageName) return;
+          event.preventDefault();
+          showPage(pageName, hash, true);
+        });
+
+        function syncPageFromHash() {
+          const hash = window.location.hash;
+          const pageName = getPageFromHash(hash);
+          if (pageName) showPage(pageName, hash, false);
+        }
+
+        window.addEventListener("popstate", syncPageFromHash);
+        window.addEventListener("hashchange", syncPageFromHash);
+        window.addEventListener("scroll", updateTopbar, { passive: true });
+        window.addEventListener("resize", updateTopbar);
+        syncPageFromHash();
+      })();
+    </script>
+  </body>
+</html>

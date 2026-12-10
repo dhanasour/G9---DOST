@@ -1,0 +1,6 @@
+FROM eclipse-temurin:17-jdk
+WORKDIR /app
+COPY . .
+RUN sh build.sh
+ENV PORT=80
+CMD ["java", "-Ddost.root=.", "-cp", "out", "ph.gov.dost.App"]
